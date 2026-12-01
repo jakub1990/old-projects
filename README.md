@@ -1,10 +1,10 @@
-#Jakub – Development Portfolio
+# Jakub – Development Portfolio
 
 This repository contains a collection of my programming projects and experiments created while learning web development.
 
 My work includes small JavaScript applications, interactive web experiences, and projects built with React, JavaScript, HTML and CSS.
 
-##Technologies:
+## Technologies:
 1. JavaScript
 2. React
 3. HTML5
@@ -12,7 +12,7 @@ My work includes small JavaScript applications, interactive web experiences, and
 5. Bootstrap
 
 
-##About
+## About
 
 This repository reflects my earlier journey into programming and hands-on learning through building projects.
 
