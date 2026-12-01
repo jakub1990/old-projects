@@ -1,23 +1,18 @@
-Jakub – Development Portfolio
+#Jakub – Development Portfolio
 
 This repository contains a collection of my programming projects and experiments created while learning web development.
 
 My work includes small JavaScript applications, interactive web experiences, and projects built with React, JavaScript, HTML and CSS.
 
-Selected Projects
-Movies Search – Movie search project.
-Travel Advisor – Travel-related web application.
-Bike Store – E-commerce website concept.
-Canvas Paint – Interactive drawing application.
-To-Do List – Task management application.
-Software Agency Homepage – Website design and frontend practice.
-Technologies
-JavaScript
-React
-HTML5
-CSS3
-Bootstrap
-About
+##Technologies:
+1. JavaScript
+2. React
+3. HTML5
+4. CSS3
+5. Bootstrap
+
+
+##About
 
 This repository reflects my earlier journey into programming and hands-on learning through building projects.
 
