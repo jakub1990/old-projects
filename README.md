@@ -1,8 +1,8 @@
-# Jakub – Development Portfolio
+# Jakub – Old-Portfolio
 
-This repository contains a collection of my programming projects and experiments created while learning web development hand-coded from scratch in the pre-AI era.
+This repository contains a collection of my programming projects and experiments created while learning web development—all hand-coded from scratch in the pre-AI era. It’s quite sentimental to me.
 
-My work includes small JavaScript applications, interactive web experiences, and projects built with React, JavaScript, HTML and CSS.
+My work includes small applications, interactive web experiences.
 
 ## Technologies:
 1. JavaScript
@@ -10,10 +10,3 @@ My work includes small JavaScript applications, interactive web experiences, and
 3. HTML5
 4. CSS3
 5. Bootstrap
-
-
-## About
-
-This repository reflects my earlier journey into programming and hands-on learning through building projects.
-
-Some projects may be outdated, as my skills and interests continue to evolve. I am currently refreshing my technical knowledge and developing new projects, particularly around Python, automation and AI.
