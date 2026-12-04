@@ -1,6 +1,6 @@
 # Jakub – Development Portfolio
 
-This repository contains a collection of my programming projects and experiments created while learning web development.
+This repository contains a collection of my programming projects and experiments created while learning web development hand-coded from scratch in the pre-AI era.
 
 My work includes small JavaScript applications, interactive web experiences, and projects built with React, JavaScript, HTML and CSS.
 
