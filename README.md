@@ -17,7 +17,3 @@ My work includes small JavaScript applications, interactive web experiences, and
 This repository reflects my earlier journey into programming and hands-on learning through building projects.
 
 Some projects may be outdated, as my skills and interests continue to evolve. I am currently refreshing my technical knowledge and developing new projects, particularly around Python, automation and AI.
-
-My goal is to combine practical software development with AI-powered solutions to solve real-world problems.
-
-Thanks for visiting!
